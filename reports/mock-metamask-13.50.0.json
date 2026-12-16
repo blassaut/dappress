@@ -2,8 +2,8 @@
   "dappressVersion": "0.11.0",
   "metamaskVersion": "13.50.0",
   "mode": "mock",
-  "browser": "chrome-for-testing 159.0.8154.59",
-  "date": "2026-12-15T00:46:09.070Z",
+  "browser": "chrome-for-testing 159.0.8154.107",
+  "date": "2026-12-16T01:59:18.759Z",
   "passed": true,
   "actions": [
     {
